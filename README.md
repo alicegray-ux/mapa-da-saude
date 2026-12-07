@@ -2,6 +2,8 @@
 
 **Encontre saúde perto de você.**
 
+**[Abrir o Mapa da Saúde](https://alicegray-ux.github.io/mapa-da-saude/)** · [Repositório público no GitHub](https://github.com/alicegray-ux/mapa-da-saude)
+
 Protótipo acadêmico independente de plataforma web georreferenciada para localização de unidades que atendem pelo SUS no município de Volta Redonda (RJ). Desenvolvido para demonstrar a camada de apresentação do TCC; não tem vínculo institucional com o SUS nem fornece diagnóstico, triagem, classificação de risco ou recomendações clínicas.
 
 ![Página inicial](capturas/mapa_inicio.png)
