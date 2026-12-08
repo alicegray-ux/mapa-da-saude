@@ -29,6 +29,8 @@ var app = builder.Build();
 app.UseCors();
 app.UseRateLimiter();
 app.MapGet("/api/health", () => Results.Ok(new { status = "ok" }));
+// Uma cópia pequena e versionada evita consultar toda a base federal em cada busca.
+app.MapGet("/api/unidades", () => Results.File(Path.Combine(AppContext.BaseDirectory, "Data", "cnes-vr.json"), "application/json"));
 app.MapGet("/api/localizacao/cep/{cep}", async (string cep, BrasilApiService postal, HttpContext context) =>
 {
     context.Response.Headers.CacheControl = "no-store";

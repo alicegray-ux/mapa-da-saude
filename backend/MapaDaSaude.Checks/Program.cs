@@ -27,6 +27,8 @@ foreach (var coordinate in new[] { "null", "\"\"", "\"NaN\"", "\"Infinity\"", "9
 Check(Parse(valid.Replace("\"coordinates\":{\"latitude\":\"-22.5231\",\"longitude\":\"-44.1042\"}", "\"coordinates\":{}")).Position == null, "endereço funciona sem coordenadas");
 try { Parse(valid.Replace("Volta Redonda", "São Paulo")); throw new Exception("Município externo aceito"); }
 catch (LookupException e) { Check(e.StatusCode == 422, "restringe município"); }
+Check(Parse(valid.Replace("-22.5231", "-22.52306").Replace("-44.1042", "-44.10417")).Position == null, "não marca centro municipal como CEP");
+Check(Parse(valid.Replace("-44.1042", "-43.1")).Position == null, "omite coordenadas fora da região");
 using var cache = new MemoryCache(new MemoryCacheOptions { SizeLimit = 10 });
 using var handler = new StubHandler(HttpStatusCode.OK, valid);
 using var http = new HttpClient(handler) { BaseAddress = new Uri("https://example.test/") };

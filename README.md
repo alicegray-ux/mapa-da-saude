@@ -8,11 +8,27 @@ Protótipo acadêmico independente de plataforma web georreferenciada para local
 
 ![Página inicial](capturas/mapa_inicio.png)
 
-## Versão 1.1.0 — localização real por CEP
+## Atualização: CNES e precisão da localização
+
+A seleção inicial contém **50 unidades reais: 46 UBS/UBSF, 1 UPA e 3 hospitais**. A cópia pequena em `src/data/cnes-vr.json` é usada pela interface e por `GET /api/unidades`. A API federal não é consultada a cada busca do visitante.
+
+Critérios: município 330630, atendimento ambulatorial SUS `SIM`, ausência de motivo de desabilitação, tipo e nome de UBS/UBSF ou UPA. Os três hospitais foram cruzados com fontes municipais de urgência. A relação não é exaustiva nem garante funcionamento atual. Cada unidade informa CNES, fonte e data cadastral; a data de coleta não substitui a atualização do registro. Serviços específicos de UBS não são presumidos.
+
+Para `27273-515`, o BrasilAPI informa Rua Campos, Siderlândia, mas retorna o centro municipal (-22.52306, -44.10417). Essa referência é descartada, mantendo endereço e `position: null`. Sem outro geocodificador, não há garantia de localização da rua por esse CEP. É possível usar **Localização → Usar minha localização**, mediante permissão, ou continuar sem distâncias. A posição do dispositivo permanece na interface.
+
+O mapa enquadra a seleção de unidades e a referência do usuário quando disponível. Coordenadas CNES são cadastrais, sujeitas a inconsistências; uma posição fora do envelope regional foi omitida. O envelope é uma verificação preliminar, não um limite municipal oficial. Distâncias são aproximadas em linha reta, calculadas somente com duas posições utilizáveis. Endereço manual não recebe coordenadas inventadas.
+
+Atualizar: `node scripts/import-cnes.mjs` (requer rede), revisar a seleção e executar `node scripts/check-cnes.mjs`, `dotnet run --project backend/MapaDaSaude.Checks` e `npm run build`. Versionar JSON e distribuição. Para outros hospitais, acrescentar evidência oficial ao importador antes de incluir. O script também aceita um JSON de resposta previamente baixada como argumento.
+
+Fontes: [API oficial CNES](https://apidadosabertos.saude.gov.br/cnes/estabelecimentos?codigo_municipio=330630&limit=20&offset=0), [rede municipal de urgência](https://www2.voltaredonda.rj.gov.br/sms/index.php/component/content/article/12-interno/21-rede-de-urgencia-e-emergencia) e [Hospital Nelson Gonçalves](https://www.voltaredonda.rj.gov.br/comunicacao/noticias/29-sms/12376-hospital-dr-nelson-dos-santos-gon%C3%A7alves-se-destaca-por-atendimento-especializado-e-servi%C3%A7os-de-refer%C3%AAncia-em-volta-redonda/).
+
+Compilação, 20 verificações da API, validação da base e consultas HTTP passaram. Verificação visual e fluxo de permissão do navegador ainda pendentes. Reinicie o backend após atualizar para aplicar a correção do CEP.
+
+## Execução local
 
 Backend C# / .NET 10 em `backend/`, integrado ao **BrasilAPI CEP v2** para consultar endereço e coordenadas aproximadas em uma única integração. O mapa usa React Leaflet 4 e OpenStreetMap, carregados sob demanda. A consulta está restrita a Volta Redonda/RJ conforme o TCC.
 
-As unidades de saúde continuam sintéticas e não recebem marcadores no mapa real. Coordenadas ausentes não impedem a consulta do endereço. Distâncias reais, rotas, autenticação, Supabase e geolocalização do dispositivo continuam fora desta entrega; a opção de localização demonstrativa permanece identificada como simulação.
+As unidades vêm da seleção CNES descrita acima. Coordenadas ausentes não impedem consultar o endereço. Rotas por vias, autenticação e Supabase continuam pendentes.
 
 ### Iniciar a versão atual
 

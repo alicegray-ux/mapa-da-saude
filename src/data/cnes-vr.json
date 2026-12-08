@@ -1,0 +1,1062 @@
+{
+  "source": "https://apidadosabertos.saude.gov.br/cnes/estabelecimentos",
+  "collectedAt": "2026-12-08T02:09:07.569Z",
+  "municipality": "330630",
+  "criteria": "UBS/UBSF e UPA identificadas pelo nome e tipo CNES, ativas segundo ausência de motivo de desabilitação, atendimento ambulatorial SUS SIM. Hospitais limitados à seleção com evidência municipal de urgência. Não é diretório exaustivo nem garantia de funcionamento atual.",
+  "units": [
+    {
+      "id": 24554,
+      "cnes": "0024554",
+      "kind": "UBS",
+      "name": "UBSF VILA MURY FERNANDO MARIO NETTO",
+      "address": "AV AMAZONAS, 267 · VILA MURY · Volta Redonda – RJ",
+      "district": "VILA MURY",
+      "cep": "27253610",
+      "phone": "2433398156",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.499949266732973,
+        "longitude": -44.10414218902588,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024554",
+      "emergencySource": null
+    },
+    {
+      "id": 24562,
+      "cnes": "0024562",
+      "kind": "UBS",
+      "name": "UBSF VILA RICA TRES POCOS VINICIUS BOBINS S SILVA",
+      "address": "RUA UM, 483 · VILA RICA · Volta Redonda – RJ",
+      "district": "VILA RICA",
+      "cep": "27280000",
+      "phone": "2433437981",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4834681,
+        "longitude": -44.1260532,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024562",
+      "emergencySource": null
+    },
+    {
+      "id": 24589,
+      "cnes": "0024589",
+      "kind": "UBS",
+      "name": "UBSF AGUA LIMPA JOSE RIBEIRO DE SOUZA JUNIOR",
+      "address": "RUA FELIPE DOS SANTOS, 545 · AGUA LIMPA · Volta Redonda – RJ",
+      "district": "AGUA LIMPA",
+      "cep": "27280000",
+      "phone": "2433508746",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": null,
+      "coordinateWarning": "Coordenadas ausentes ou fora da região esperada; marcador omitido.",
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024589",
+      "emergencySource": null
+    },
+    {
+      "id": 24597,
+      "cnes": "0024597",
+      "kind": "UBS",
+      "name": "UBSF TRES POCOS FOA PROF AMERICA ALVARENGA BRAVO",
+      "address": "AV PAULO ERLEI ALVES ABRANTES, 1325 · TRES POCOS · Volta Redonda – RJ",
+      "district": "TRES POCOS",
+      "cep": "27240560",
+      "phone": "2433392050",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4962661,
+        "longitude": -44.0462474,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024597",
+      "emergencySource": null
+    },
+    {
+      "id": 24627,
+      "cnes": "0024627",
+      "kind": "UBS",
+      "name": "UBSF ACUDE II GEORGE FURTADO VIEIRA PANDEIRINHO",
+      "address": "RUA QUATRO, 056 · ACUDE II · Volta Redonda – RJ",
+      "district": "ACUDE II",
+      "cep": "27280000",
+      "phone": "2433 391947/ 333757",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4985163,
+        "longitude": -44.0403995,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024627",
+      "emergencySource": null
+    },
+    {
+      "id": 24635,
+      "cnes": "0024635",
+      "kind": "UBS",
+      "name": "UBSF ACUDE I CELIA MOREN NETTO",
+      "address": "RUA VEREADOR ACACIO DA ROCHA, 84 · ACUDE I · Volta Redonda – RJ",
+      "district": "ACUDE I",
+      "cep": "27276385",
+      "phone": "2433399169",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4972621,
+        "longitude": -44.1420532,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024635",
+      "emergencySource": null
+    },
+    {
+      "id": 24651,
+      "cnes": "0024651",
+      "kind": "UBS",
+      "name": "UBSF RETIRO II DR JADER BOECHAT",
+      "address": "AV GRANDES LOJAS, 77 · RETIRO · Volta Redonda – RJ",
+      "district": "RETIRO",
+      "cep": "27250150",
+      "phone": "2433399688",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.510118764561383,
+        "longitude": -44.093499183654785,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024651",
+      "emergencySource": null
+    },
+    {
+      "id": 24678,
+      "cnes": "0024678",
+      "kind": "UBS",
+      "name": "UBSF BELO HORIZONTE EDITH RODRIGUES DE SOUZA",
+      "address": "RUA NESTORIO, 311 · BELO HORIZONTE · Volta Redonda – RJ",
+      "district": "BELO HORIZONTE",
+      "cep": "27281030",
+      "phone": "2433392134",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.510158410262864,
+        "longitude": -44.093520641326904,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024678",
+      "emergencySource": null
+    },
+    {
+      "id": 24686,
+      "cnes": "0024686",
+      "kind": "UBS",
+      "name": "UBSF COQUEIROS FRANCISCO DE NOVAES",
+      "address": "RUA D, 45 · COQUEIROS · Volta Redonda – RJ",
+      "district": "COQUEIROS",
+      "cep": "27280450",
+      "phone": "2433392110",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4912391,
+        "longitude": -44.0850181,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024686",
+      "emergencySource": null
+    },
+    {
+      "id": 24694,
+      "cnes": "0024694",
+      "kind": "UBS",
+      "name": "UBSF MARIANA TORRES DURSESO JOSE RIBEIRO",
+      "address": "ALAMEDA 32, 111 · MARIANA TORRES · Volta Redonda – RJ",
+      "district": "MARIANA TORRES",
+      "cep": "27279410",
+      "phone": "2433384561",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.51007911884854,
+        "longitude": -44.09358501434326,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024694",
+      "emergencySource": null
+    },
+    {
+      "id": 24716,
+      "cnes": "0024716",
+      "kind": "UBS",
+      "name": "UBSF SIDERLANDIA JOSE DOMINGOS MACEDO",
+      "address": "RUA ONZE, 20 · SIDERLANDIA · Volta Redonda – RJ",
+      "district": "SIDERLANDIA",
+      "cep": "27273280",
+      "phone": "2433396540",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5414502,
+        "longitude": -44.0659945,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024716",
+      "emergencySource": null
+    },
+    {
+      "id": 24724,
+      "cnes": "0024724",
+      "kind": "UBS",
+      "name": "UBSF BELMONTE VEREADOR ADAO PEDRO ALVES",
+      "address": "AVENIDA PELOTAS, 149 · BELMONTE · Volta Redonda – RJ",
+      "district": "BELMONTE",
+      "cep": "27277330",
+      "phone": "2433 392092",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.511116729694347,
+        "longitude": -44.13591354884633,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024724",
+      "emergencySource": null
+    },
+    {
+      "id": 24732,
+      "cnes": "0024732",
+      "kind": "UBS",
+      "name": "UBSF JARDIM CIDADE DO ACO ELIAS ALVES DE OLIVEIRA",
+      "address": "RUA GRANDES LOJAS, 77 · RETIRO · Volta Redonda – RJ",
+      "district": "RETIRO",
+      "cep": "27275420",
+      "phone": "2433456427",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5012422,
+        "longitude": -44.12026295,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024732",
+      "emergencySource": null
+    },
+    {
+      "id": 24791,
+      "cnes": "0024791",
+      "kind": "UBS",
+      "name": "UBS RUSTICO JOSE GASPAR ABREU GUIMARAES",
+      "address": "RUA SETENTA E CINCO, 80 · RUSTICO · Volta Redonda – RJ",
+      "district": "RUSTICO",
+      "cep": "27262470",
+      "phone": "2433378124",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5208424,
+        "longitude": -44.1124083,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024791",
+      "emergencySource": null
+    },
+    {
+      "id": 24821,
+      "cnes": "0024821",
+      "kind": "UBS",
+      "name": "UBS MONTE CASTELO MARIA DO CARMO OLIVEIRA RIOS TIA CARMEM",
+      "address": "RUA TREZENTOS E DEZOITO, 98 · SESSENTA · Volta Redonda – RJ",
+      "district": "SESSENTA",
+      "cep": "27256270",
+      "phone": "2433378235",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5238481,
+        "longitude": -44.0925638,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024821",
+      "emergencySource": null
+    },
+    {
+      "id": 24848,
+      "cnes": "0024848",
+      "kind": "UBS",
+      "name": "UBSF SAO GERALDO MARIA NILCE FAGUNDES COSTA",
+      "address": "RUA CAPITAO BENEDITO LOPES BRAGANCA, 796 · SAO GERALDO · Volta Redonda – RJ",
+      "district": "SAO GERALDO",
+      "cep": "27253510",
+      "phone": "2433399167",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5159393,
+        "longitude": -44.0847568,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024848",
+      "emergencySource": null
+    },
+    {
+      "id": 24953,
+      "cnes": "0024953",
+      "kind": "UBS",
+      "name": "UBSF SANTA RITA DO ZARUR MARCILIA CANDIDA DE OLIVEIRA",
+      "address": "RUA LAMBARI, 215 · SANTA RITA ZARUR · Volta Redonda – RJ",
+      "district": "SANTA RITA ZARUR",
+      "cep": "27288190",
+      "phone": "2433399094",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4663753,
+        "longitude": -44.1058134,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300024953",
+      "emergencySource": null
+    },
+    {
+      "id": 29149,
+      "cnes": "0029149",
+      "kind": "UBS",
+      "name": "UBSF ROMA I SEBASTIAO ALBANO DA SILVA",
+      "address": "RUA BAOBA, 73 · ROMA I · Volta Redonda – RJ",
+      "district": "ROMA I",
+      "cep": "27257505",
+      "phone": "2433206221",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5958817,
+        "longitude": -44.0780644,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300029149",
+      "emergencySource": null
+    },
+    {
+      "id": 29157,
+      "cnes": "0029157",
+      "kind": "UBS",
+      "name": "UBSF ROMA II ELZA FELIX DE OLIVEIRA",
+      "address": "RUA SETE, 139 · ROMA II · Volta Redonda – RJ",
+      "district": "ROMA II",
+      "cep": "27257785",
+      "phone": "24 33206082",
+      "hours": "ATENDIMENTO NOS TURNOS DA MANHA, TARDE E NOITE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4958697,
+        "longitude": -44.0834248,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300029157",
+      "emergencySource": null
+    },
+    {
+      "id": 2797089,
+      "cnes": "2797089",
+      "kind": "UBS",
+      "name": "UBSF VILA BRASILIA MARIA DIAS DE ASSIS",
+      "address": "RUA NOVA BRASILIA, 424 · VILA BRASILIA · Volta Redonda – RJ",
+      "district": "VILA BRASILIA",
+      "cep": "27280000",
+      "phone": "2433392071",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.50999982738875,
+        "longitude": -44.093263149261475,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797089",
+      "emergencySource": null
+    },
+    {
+      "id": 2797097,
+      "cnes": "2797097",
+      "kind": "UBS",
+      "name": "UBSF SIDEROPOLIS CARLOS ALBERTO LUCAS",
+      "address": "RUA SESSENTA, 2000 · SIDEROPOLIS · Volta Redonda – RJ",
+      "district": "SIDEROPOLIS",
+      "cep": "27256140",
+      "phone": "2433394243",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5255359,
+        "longitude": -44.104989,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797097",
+      "emergencySource": null
+    },
+    {
+      "id": 2797100,
+      "cnes": "2797100",
+      "kind": "UBS",
+      "name": "UBSF 249 MERCES MARIA PORTELA",
+      "address": "AV EUROPA, 745 · 249 · Volta Redonda – RJ",
+      "district": "249",
+      "cep": "27261110",
+      "phone": "Não informado no CNES",
+      "hours": "ATENDIMENTO NOS TURNOS DA MANHA, TARDE E NOITE",
+      "updatedAt": "2026-12-02",
+      "position": {
+        "latitude": -22.5281406,
+        "longitude": -44.1271889,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797100",
+      "emergencySource": null
+    },
+    {
+      "id": 2797119,
+      "cnes": "2797119",
+      "kind": "UBS",
+      "name": "UBS CAIEIRAS WILSON LEMOS COELHO",
+      "address": "AV IMPRENSA, 1150 · CAIEIRAS · Volta Redonda – RJ",
+      "district": "CAIEIRAS",
+      "cep": "27220030",
+      "phone": "2433417501",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.480005900000002,
+        "longitude": -44.055643179664585,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797119",
+      "emergencySource": null
+    },
+    {
+      "id": 2797127,
+      "cnes": "2797127",
+      "kind": "UBS",
+      "name": "UBS DOM BOSCO JOSE HENRIQUE SOBRINHO",
+      "address": "RUA DEODORO DA FONSECA, 43 · DOM BOSCO · Volta Redonda – RJ",
+      "district": "DOM BOSCO",
+      "cep": "27286020",
+      "phone": "2433411084",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4753885,
+        "longitude": -44.0569018,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797127",
+      "emergencySource": null
+    },
+    {
+      "id": 2797135,
+      "cnes": "2797135",
+      "kind": "UBS",
+      "name": "UBSF VOLTA GRANDE GOTARDO FIRMINO NETTO",
+      "address": "RUA SARGENTO PAULO MOREIRA, 200 · VOLTA GRANDE 3 · Volta Redonda – RJ",
+      "district": "VOLTA GRANDE 3",
+      "cep": "27211150",
+      "phone": "2433399259",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4848919,
+        "longitude": -44.0805414,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797135",
+      "emergencySource": null
+    },
+    {
+      "id": 2797143,
+      "cnes": "2797143",
+      "kind": "UBS",
+      "name": "UBS SAO LUIZ FRANCISCO DE ASSIS MACIEL DA SILVEIRA",
+      "address": "AV FRANCISCO CRISOSTONOS TORRES, 88 · SAO LUIZ · Volta Redonda – RJ",
+      "district": "SAO LUIZ",
+      "cep": "27286440",
+      "phone": "Não informado no CNES",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.47532528131408,
+        "longitude": -44.06594753265381,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797143",
+      "emergencySource": null
+    },
+    {
+      "id": 2797151,
+      "cnes": "2797151",
+      "kind": "UBS",
+      "name": "UBS CANDELARIA ZARIFO FERNANDES COELHO",
+      "address": "RUA MAURO FRANCISCO TORRES, 850 · CANDELARIA · Volta Redonda – RJ",
+      "district": "CANDELARIA",
+      "cep": "27286390",
+      "phone": "2433 385391",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4725958,
+        "longitude": -44.075112,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797151",
+      "emergencySource": null
+    },
+    {
+      "id": 2797178,
+      "cnes": "2797178",
+      "kind": "UBS",
+      "name": "UBSF SANTA CRUZ GUANAHYRO FERREIRA NETTO",
+      "address": "AV ORLANDO JERONIMO TELLES, 130 · SANTA CRUZ · Volta Redonda – RJ",
+      "district": "SANTA CRUZ",
+      "cep": "27288070",
+      "phone": "24 33381481",
+      "hours": "ATENDIMENTO CONTINUO DE 24 HORAS/DIA (PLANTAO:INCLUI SABADOS, DOMINGOS E FERIADOS)",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.510178233109333,
+        "longitude": -44.09358501434326,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797178",
+      "emergencySource": null
+    },
+    {
+      "id": 2797186,
+      "cnes": "2797186",
+      "kind": "UBS",
+      "name": "UBSF VILA AMERICANA ROGERIO LEOPOLDO TOLEDO",
+      "address": "RUA ESTADOS UNIDOS, 324 · VILA AMERICANA · Volta Redonda – RJ",
+      "district": "VILA AMERICANA",
+      "cep": "27212160",
+      "phone": "2433508636",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4962971,
+        "longitude": -44.0748064,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797186",
+      "emergencySource": null
+    },
+    {
+      "id": 2797208,
+      "cnes": "2797208",
+      "kind": "UBS",
+      "name": "UBSF SAO LUCAS JOAO LOUREIRO",
+      "address": "RUA VEREADOR FRANCISCO EVANGELISTA DELGADO, S/N · SAO LUCAS · Volta Redonda – RJ",
+      "district": "SAO LUCAS",
+      "cep": "27265050",
+      "phone": "2433426247",
+      "hours": "ATENDIMENTO NOS TURNOS DA MANHA, TARDE E NOITE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5320814,
+        "longitude": -44.1168847,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797208",
+      "emergencySource": null
+    },
+    {
+      "id": 2797216,
+      "cnes": "2797216",
+      "kind": "UBS",
+      "name": "UBSF SAO CARLOS SATIRO VICENTE PEREIRA",
+      "address": "AV FLORESTAL, 195 · SAO CARLOS · Volta Redonda – RJ",
+      "district": "SAO CARLOS",
+      "cep": "27265270",
+      "phone": "2433394253",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5282604,
+        "longitude": -44.1266969,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797216",
+      "emergencySource": null
+    },
+    {
+      "id": 2797291,
+      "cnes": "2797291",
+      "kind": "UBS",
+      "name": "UBSF CONFORTO SEBASTIAO RODRIGUES FERREIRA",
+      "address": "RUA NOSSA SENHORA DA CONCEICAO, 363 · CONFORTO · Volta Redonda – RJ",
+      "district": "CONFORTO",
+      "cep": "27262030",
+      "phone": "2433394195",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5235431,
+        "longitude": -44.1229217,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302797291",
+      "emergencySource": null
+    },
+    {
+      "id": 3008258,
+      "cnes": "3008258",
+      "kind": "UBS",
+      "name": "UBS JARDIM PARAIBA SEBASTIAO DA SILVEIRA GUIMARAES",
+      "address": "RUA QUINHENTOS E QUARENTA E SEIS, 95 · JARDIM PARAIBA · Volta Redonda – RJ",
+      "district": "JARDIM PARAIBA",
+      "cep": "27215170",
+      "phone": "2433399217",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5104143,
+        "longitude": -44.09574685,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306303008258",
+      "emergencySource": null
+    },
+    {
+      "id": 3269892,
+      "cnes": "3269892",
+      "kind": "UBS",
+      "name": "UBSF VILA RICA JARDIM TIRADENTES DR OSWALDO RICHIERI",
+      "address": "RUA VINTE, 354 · CONJ HAB VILA RICA · Volta Redonda – RJ",
+      "district": "CONJ HAB VILA RICA",
+      "cep": "27259480",
+      "phone": "2433451666",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4955629,
+        "longitude": -44.0816985,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306303269892",
+      "emergencySource": null
+    },
+    {
+      "id": 3553299,
+      "cnes": "3553299",
+      "kind": "UBS",
+      "name": "UBSF JARDIM BELMONTE JULIO BERTHOLDO FILHO",
+      "address": "RUA CONCEICAO DE MACABU, 151 · SIDERLANDIA · Volta Redonda – RJ",
+      "district": "SIDERLANDIA",
+      "cep": "27274265",
+      "phone": "2433371827",
+      "hours": "ATENDIMENTO SOMENTE A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.512556954051437,
+        "longitude": -44.1046142578125,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306303553299",
+      "emergencySource": null
+    },
+    {
+      "id": 4046692,
+      "cnes": "4046692",
+      "kind": "UBS",
+      "name": "UBSF PADRE JOSIMO ANTONIO CARLOS FERRARO ARAUJO",
+      "address": "RUA QUINZE, 501 · PADRE JOSIMO · Volta Redonda – RJ",
+      "district": "PADRE JOSIMO",
+      "cep": "27276260",
+      "phone": "2433477763",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.512993048451072,
+        "longitude": -44.14572715759277,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306304046692",
+      "emergencySource": null
+    },
+    {
+      "id": 5015847,
+      "cnes": "5015847",
+      "kind": "UBS",
+      "name": "UBSF VERDE VALE LOURIVAL FERREIRA PEIXOTO",
+      "address": "RUA DAS PALMEIRAS, 154 · VERDE VALE · Volta Redonda – RJ",
+      "district": "VERDE VALE",
+      "cep": "27279740",
+      "phone": "2433 399740",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4866837,
+        "longitude": -44.1171972,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306305015847",
+      "emergencySource": null
+    },
+    {
+      "id": 5446376,
+      "cnes": "5446376",
+      "kind": "UBS",
+      "name": "UBSF EUCALIPTAL ADALZIRA TERTULIANO",
+      "address": "RUA VEREADOR RAIMUNDO DIOGO, 341 · EUCALIPTAL · Volta Redonda – RJ",
+      "district": "EUCALIPTAL",
+      "cep": "27263090",
+      "phone": "2433426441",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4886737,
+        "longitude": -44.0819322,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306305446376",
+      "emergencySource": null
+    },
+    {
+      "id": 5519616,
+      "cnes": "5519616",
+      "kind": "UBS",
+      "name": "UBSF NOVA PRIMAVERA IRMA TEREZINHA DE CASTRO",
+      "address": "RUA PONCIANO GUIMARAES, 12 · NOVA PRIMAVERA · Volta Redonda – RJ",
+      "district": "NOVA PRIMAVERA",
+      "cep": "27214615",
+      "phone": "2433393392",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.510039473124326,
+        "longitude": -44.09356355667114,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306305519616",
+      "emergencySource": null
+    },
+    {
+      "id": 5987938,
+      "cnes": "5987938",
+      "kind": "UBS",
+      "name": "UBSF SANTO AGOSTINHO DRA PAULA HERICA ROCHA DE AZEVEDO",
+      "address": "RUA SOLDADO FRANCISCO ALVES DA ROCHA, 20 · SANTO AGOSTINHO · Volta Redonda – RJ",
+      "district": "SANTO AGOSTINHO",
+      "cep": "27210070",
+      "phone": "2433392078",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.489560937570783,
+        "longitude": -44.07491683959961,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306305987938",
+      "emergencySource": null
+    },
+    {
+      "id": 6125107,
+      "cnes": "6125107",
+      "kind": "UBS",
+      "name": "UBSF RETIRO FABRICIO COSTA CURY",
+      "address": "AV ANTONIO DE ALMEIDA, 1938 · RETIRO · Volta Redonda – RJ",
+      "district": "RETIRO",
+      "cep": "27275040",
+      "phone": "33458398",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.50064311589025,
+        "longitude": -44.12304639816284,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306306125107",
+      "emergencySource": null
+    },
+    {
+      "id": 6469418,
+      "cnes": "6469418",
+      "kind": "UBS",
+      "name": "UBSF PONTE ALTA VICTOR JOSE ROSTIROLLA CESAR",
+      "address": "RUA AURORA BEZERRA, 463 · PONTE ALTA · Volta Redonda – RJ",
+      "district": "PONTE ALTA",
+      "cep": "27267550",
+      "phone": "2433424386",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5285305,
+        "longitude": -44.1327117,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306306469418",
+      "emergencySource": null
+    },
+    {
+      "id": 7693524,
+      "cnes": "7693524",
+      "kind": "UBS",
+      "name": "UBSF SAO JOAO EBER GOMES",
+      "address": "RUA ARARIBOIA, 332 · SAO JOAO · Volta Redonda – RJ",
+      "district": "SAO JOAO",
+      "cep": "27250150",
+      "phone": "24033399417",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5180134,
+        "longitude": -44.0925428,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306307693524",
+      "emergencySource": null
+    },
+    {
+      "id": 9093451,
+      "cnes": "9093451",
+      "kind": "UBS",
+      "name": "UBSF JARDIM BELVEDERE VEREADOR ONICIO ZAMBOTI",
+      "address": "AV CRISTOVAO MOREIRA DA SILVA, 240 · JARDIM BELVEDERE · Volta Redonda – RJ",
+      "district": "JARDIM BELVEDERE",
+      "cep": "27258030",
+      "phone": "24-33399416",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5297383,
+        "longitude": -44.0687786,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306309093451",
+      "emergencySource": null
+    },
+    {
+      "id": 9555447,
+      "cnes": "9555447",
+      "kind": "UBS",
+      "name": "UBSF AGUA LIMPA II CARLOS GOMES DE FREITAS",
+      "address": "VIOLETAS, 214 · AGUA LIMPA · Volta Redonda – RJ",
+      "district": "AGUA LIMPA",
+      "cep": "27250240",
+      "phone": "33396900",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.506106,
+        "longitude": -44.072278,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306309555447",
+      "emergencySource": null
+    },
+    {
+      "id": 9719717,
+      "cnes": "9719717",
+      "kind": "UBS",
+      "name": "UBS SAO SEBASTIAO LLEONIDIA MAIA DE ABREU CORDEIRO",
+      "address": "RUA DOIS, S/N · SAO SEBATIAO · Volta Redonda – RJ",
+      "district": "SAO SEBATIAO",
+      "cep": "27286490",
+      "phone": "Não informado no CNES",
+      "hours": "ATENDIMENTOS NOS TURNOS DA MANHA E A TARDE",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4947957,
+        "longitude": -44.086733,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306309719717",
+      "emergencySource": null
+    },
+    {
+      "id": 6272320,
+      "cnes": "6272320",
+      "kind": "UPA",
+      "name": "UPA 24 HS VOLTA REDONDA",
+      "address": "RUA MIL E DEZESSETE, 660 · STO AGOSTINHO · Volta Redonda – RJ",
+      "district": "STO AGOSTINHO",
+      "cep": "27210240",
+      "phone": "2433384501",
+      "hours": "ATENDIMENTO CONTINUO DE 24 HORAS/DIA (PLANTAO:INCLUI SABADOS, DOMINGOS E FERIADOS)",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4882741,
+        "longitude": -44.0716486,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [
+        "Pronto atendimento"
+      ],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306306272320",
+      "emergencySource": "https://www2.voltaredonda.rj.gov.br/sms/index.php/component/content/article/12-interno/21-rede-de-urgencia-e-emergencia"
+    },
+    {
+      "id": 25135,
+      "cnes": "0025135",
+      "kind": "Hospital",
+      "name": "HOSPITAL MUNICIPAL SAO JOAO BATISTA",
+      "address": "RUA NOSSA SENHORA DAS GRACAS, 235 · SAO GERALDO · Volta Redonda – RJ",
+      "district": "SAO GERALDO",
+      "cep": "27253610",
+      "phone": "2433424144",
+      "hours": "ATENDIMENTO CONTINUO DE 24 HORAS/DIA (PLANTAO:INCLUI SABADOS, DOMINGOS E FERIADOS)",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5008898,
+        "longitude": -44.0514597,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [
+        "Pronto atendimento"
+      ],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300025135",
+      "emergencySource": "https://www2.voltaredonda.rj.gov.br/sms/index.php/component/content/article/12-interno/21-rede-de-urgencia-e-emergencia"
+    },
+    {
+      "id": 25143,
+      "cnes": "0025143",
+      "kind": "Hospital",
+      "name": "HOSPITAL MUNICIPAL DR MUNIR RAFFUL",
+      "address": "AV JARAGUA, 1020 · RETIRO · Volta Redonda – RJ",
+      "district": "RETIRO",
+      "cep": "27277130",
+      "phone": "2433399393",
+      "hours": "ATENDIMENTO CONTINUO DE 24 HORAS/DIA (PLANTAO:INCLUI SABADOS, DOMINGOS E FERIADOS)",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.4994878,
+        "longitude": -44.122840027650305,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [
+        "Pronto atendimento"
+      ],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306300025143",
+      "emergencySource": "https://www2.voltaredonda.rj.gov.br/sms/index.php/component/content/article/12-interno/21-rede-de-urgencia-e-emergencia"
+    },
+    {
+      "id": 2708078,
+      "cnes": "2708078",
+      "kind": "Hospital",
+      "name": "HOSPITAL DR NELSON DOS SANTOS GONCALVES",
+      "address": "RUA DEPUTADO GERALDO DI BIASE, S/N · ATERRADO · Volta Redonda – RJ",
+      "district": "ATERRADO",
+      "cep": "27213080",
+      "phone": "2433399540",
+      "hours": "ATENDIMENTO CONTINUO DE 24 HORAS/DIA (PLANTAO:INCLUI SABADOS, DOMINGOS E FERIADOS)",
+      "updatedAt": "2025-09-03",
+      "position": {
+        "latitude": -22.5070076,
+        "longitude": -44.0878168,
+        "source": "CNES"
+      },
+      "coordinateWarning": null,
+      "services": [
+        "Pronto atendimento"
+      ],
+      "source": "https://cnes2.datasus.gov.br/Mod_Ind_Unidade.asp?VCo_Unidade=3306302708078",
+      "emergencySource": "https://www.voltaredonda.rj.gov.br/comunicacao/noticias/29-sms/12376-hospital-dr-nelson-dos-santos-gon%C3%A7alves-se-destaca-por-atendimento-especializado-e-servi%C3%A7os-de-refer%C3%AAncia-em-volta-redonda/"
+    }
+  ]
+}

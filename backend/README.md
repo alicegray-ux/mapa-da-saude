@@ -61,3 +61,9 @@ No backend, configure `AllowedOrigins__0` com a origem exata do frontend (por ex
 Os serviços são gratuitos para a integração proposta, mas disponibilidade e limites pertencem aos provedores. O mapa usa carregamento normal do navegador, atribuição visível e nenhum download em massa/offline.
 
 Referências: [BrasilAPI CEP v2](https://brasilapi.com.br/docs#tag/CEP-V2), [política dos tiles OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/), [direitos e atribuição OSM](https://www.openstreetmap.org/copyright).
+
+## Atualização CNES e precisão
+
+A versão atual substitui a lista sintética por uma seleção versionada de 50 unidades reais. `GET /api/unidades` retorna essa cópia, também incluída no frontend. O arquivo é copiado para a distribuição da API; atualize com `node scripts/import-cnes.mjs`, revise e compile novamente. Fontes e critérios estão no README principal e no JSON.
+
+O centro municipal retornado pelo BrasilAPI (-22.52306, -44.10417) é descartado: não localiza a rua do CEP. Sem coordenadas específicas, a resposta mantém o endereço e `position: null`. Valores fora do envelope regional também são descartados. Essa checagem não comprova precisão do imóvel nem substitui limite municipal oficial. A localização opcional do navegador permanece no frontend. As descrições de registros sintéticos acima correspondem à versão anterior.
