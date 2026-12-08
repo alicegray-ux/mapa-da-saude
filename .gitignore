@@ -2,3 +2,7 @@ node_modules/
 dist/
 .env*
 *.log
+**/bin/
+**/obj/
+.vs/
+!.env.example
