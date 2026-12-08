@@ -1,1 +1,28 @@
-{"name":"mapa-da-saude","private":true,"version":"1.0.1","type":"module","scripts":{"dev":"vite","build":"tsc --noEmit && vite build","preview":"vite preview"},"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1"},"devDependencies":{"@types/react":"^18.3.18","@types/react-dom":"^18.3.5","@tailwindcss/vite":"^4.1.10","tailwindcss":"^4.1.10","typescript":"^5.8.3","vite":"^6.3.5"}}
+{
+  "name": "mapa-da-saude",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "api": "dotnet run --project backend/MapaDaSaude.Api",
+    "test:api": "dotnet run --project backend/MapaDaSaude.Checks"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.10",
+    "@types/leaflet": "^1.9.23",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "tailwindcss": "^4.1.10",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

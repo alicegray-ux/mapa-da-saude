@@ -20,3 +20,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Leaflet 1.9.4: BSD-2-Clause, texto integral em public/licenses/leaflet.txt.
+React Leaflet 4.2.1 e @react-leaflet/core 2.1.0: Hippocratic-2.1, texto integral em public/licenses/react-leaflet.txt.
+OpenStreetMap: dados sob ODbL, atribui??o vis?vel no mapa. https://www.openstreetmap.org/copyright
+BrasilAPI: servi?o externo gratuito, documenta??o em https://brasilapi.com.br/docs
