@@ -8,7 +8,33 @@ Protótipo acadêmico independente de plataforma web georreferenciada para local
 
 ![Página inicial](capturas/mapa_inicio.png)
 
-## Versão 1.0.1 — demonstração
+## Versão 1.1.0 — localização real por CEP
+
+Backend C# / .NET 10 em `backend/`, integrado ao **BrasilAPI CEP v2** para consultar endereço e coordenadas aproximadas em uma única integração. O mapa usa React Leaflet 4 e OpenStreetMap, carregados sob demanda. A consulta está restrita a Volta Redonda/RJ conforme o TCC.
+
+As unidades de saúde continuam sintéticas e não recebem marcadores no mapa real. Coordenadas ausentes não impedem a consulta do endereço. Distâncias reais, rotas, autenticação, Supabase e geolocalização do dispositivo continuam fora desta entrega; a opção de localização demonstrativa permanece identificada como simulação.
+
+### Iniciar a versão atual
+
+Pré-requisitos: Node.js 22/24 e SDK .NET 10. Execute `npm ci` na raiz e abra dois terminais:
+
+```sh
+# Terminal 1 — API
+dotnet run --project backend/MapaDaSaude.Api
+
+# Terminal 2 — frontend
+npm run dev
+```
+
+No PowerShell, use `npm.cmd` se a execução de `npm.ps1` estiver bloqueada. Abra o endereço informado pelo Vite, escolha **Buscar unidades**, consulte `27215-010` e observe o endereço e o mapa. Os dados são enviados ao BrasilAPI somente quando você aciona **Consultar**.
+
+Para testar: `dotnet run --project backend/MapaDaSaude.Checks` e `npm run build`. A compilação e 18 verificações automáticas passaram; a API também foi testada por HTTP com consulta real, erros e proxy do Vite. A validação visual no navegador ficou pendente por indisponibilidade da ferramenta de acesso nesta sessão.
+
+Veja [estrutura, rotas e configuração da API](backend/README.md). O GitHub Pages não executa o backend: a publicação funcional precisa de uma API hospedada e de `VITE_API_URL` configurada antes do build. A versão publicada em `main` não é atualizada automaticamente por esta branch de implementação.
+
+## Histórico da versão 1.0.1 — demonstração anterior
+
+As seções seguintes registram o comportamento e os testes da versão anterior; para executar a versão atual, siga as instruções acima.
 
 Identidade visual baseada no template aprovado: verde e branco, ilustração de uma senhora, tipografia ampla, ações principais bem definidas, navegação responsiva, aumento de fonte, alto contraste e foco visível. A busca como visitante não exige nome ou cadastro e não persiste dados. A opção de conta exibe aviso de funcionalidade ainda não implementada.
 
