@@ -50,10 +50,14 @@ public sealed class BrasilApiService(HttpClient client, IMemoryCache cache)
         if (root.TryGetProperty("location", out var location) && location.ValueKind == JsonValueKind.Object &&
             location.TryGetProperty("coordinates", out var coordinates) && coordinates.ValueKind == JsonValueKind.Object &&
             TryCoordinate(coordinates, "latitude", out var latitude) && TryCoordinate(coordinates, "longitude", out var longitude) &&
-            latitude is >= -90 and <= 90 && longitude is >= -180 and <= 180 && !(latitude == 0 && longitude == 0))
+            latitude is >= -22.7 and <= -22.3 && longitude is >= -44.25 and <= -43.9)
             position = new Position(latitude, longitude, "BrasilAPI CEP v2 / OpenStreetMap");
+        // O CEP v2 pode devolver o centro municipal como fallback, sem precisão de rua.
+        if (position is not null && Math.Abs(position.Latitude - (-22.52306)) < 0.00002 &&
+            Math.Abs(position.Longitude - (-44.10417)) < 0.00002)
+            position = null;
         return new LocationResult(address, position, position is null
-            ? "Endereço encontrado, mas o BrasilAPI não retornou coordenadas válidas. O mapa mostra a região de Volta Redonda."
+            ? "Endereço encontrado, mas sem coordenadas específicas confiáveis: o provedor pode retornar apenas o centro da cidade. O mapa mostra a região, sem marcador do CEP. Use a localização do dispositivo para obter sua posição."
             : "Localização aproximada do CEP; não representa o imóvel nem um trajeto.");
     }
 
