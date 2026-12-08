@@ -1,5 +1,14 @@
 # Histórico
 
+## CNES e correção de precisão — 2026-12-07
+
+- Substitui registros fictícios por 50 unidades CNES com fontes e datas, incluindo três hospitais cruzados com fontes municipais de urgência.
+- Descarta centro municipal retornado pelo BrasilAPI e coordenadas fora do envelope regional; não inventa localização para CEP sem posição específica.
+- Desenha unidades e enquadra a seleção no mapa; calcula distância aproximada somente com coordenadas utilizáveis.
+- Adiciona localização do navegador por ação explícita e permissão, importador CNES e verificação do cadastro.
+- Expõe a base versionada em GET /api/unidades, também incluída no frontend.
+- Compilação, 20 verificações da API, cadastro e HTTP aprovados. Validação visual e permissão no navegador pendentes.
+
 ## 1.1.0 — 2026-12-07
 
 - Adiciona API C#/.NET 10 para BrasilAPI CEP v2, com validação de município, cache limitado, timeout e tratamento de falhas.
