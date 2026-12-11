@@ -50,7 +50,7 @@ Na integração local, foram observados HTTP 200 para `27215010` (Travessa Berna
 
 ## Hospedagem
 
-GitHub Pages serve somente arquivos estáticos; ele não executa esta API C#. Para publicação funcional, hospede a API separadamente, com HTTPS, e configure antes do build do frontend:
+GitHub Pages serve somente arquivos estáticos; ele não executa esta API C#. Sem `VITE_API_URL`, o build do frontend consulta o BrasilAPI diretamente pelo navegador. A API C# continua disponível no desenvolvimento e pode ser hospedada opcionalmente, com HTTPS. Para usá-la no site publicado, configure antes do build do frontend:
 
 ```text
 VITE_API_URL=https://endereco-publico-da-api

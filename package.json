@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "api": "dotnet run --project backend/MapaDaSaude.Api",
-    "test:api": "dotnet run --project backend/MapaDaSaude.Checks"
+    "test:api": "dotnet run --project backend/MapaDaSaude.Checks",
+    "test:location": "node scripts/check-location.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
