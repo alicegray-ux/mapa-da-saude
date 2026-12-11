@@ -46,7 +46,7 @@ No PowerShell, use `npm.cmd` se a execução de `npm.ps1` estiver bloqueada. Abr
 
 Para testar: `dotnet run --project backend/MapaDaSaude.Checks` e `npm run build`. A compilação e 18 verificações automáticas passaram; a API também foi testada por HTTP com consulta real, erros e proxy do Vite. A validação visual no navegador ficou pendente por indisponibilidade da ferramenta de acesso nesta sessão.
 
-Veja [estrutura, rotas e configuração da API](backend/README.md). O GitHub Pages não executa o backend: a publicação funcional precisa de uma API hospedada e de `VITE_API_URL` configurada antes do build. A versão publicada em `main` não é atualizada automaticamente por esta branch de implementação.
+Veja [estrutura, rotas e configuração da API](backend/README.md). O GitHub Pages não executa o backend. No build estático, sem `VITE_API_URL`, a consulta de CEP é feita diretamente ao BrasilAPI pelo navegador, preservando a restrição a Volta Redonda e a validação das coordenadas. Não é necessário configurar variável de ambiente para usar o CEP no Pages. Uma API própria pode ser usada opcionalmente definindo `VITE_API_URL` antes do build; no desenvolvimento, o proxy local continua sendo usado. A consulta direta depende da disponibilidade e do CORS do BrasilAPI e não usa o cache nem o limite de concorrência do backend. Execute `npm run test:location` e `npm run build` para verificar e gerar a distribuição em `docs/`.
 
 ## Histórico da versão 1.0.1 — demonstração anterior
 
